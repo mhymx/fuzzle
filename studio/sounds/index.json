@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fx01",
+    "name": "Shutter",
+    "group": "Effects",
+    "duration": 0.234
+  },
+  {
+    "id": "fx02",
+    "name": "Paper shuffle",
+    "group": "Effects",
+    "duration": 1.115
+  },
+  {
+    "id": "fx03",
+    "name": "Desk tap",
+    "group": "Effects",
+    "duration": 0.282
+  },
+  {
+    "id": "fx04",
+    "name": "Wood bounce",
+    "group": "Effects",
+    "duration": 0.892
+  },
+  {
+    "id": "fx05",
+    "name": "Switch",
+    "group": "Effects",
+    "duration": 0.458
+  },
+  {
+    "id": "fx06",
+    "name": "Air sweep",
+    "group": "Effects",
+    "duration": 1.17
+  },
+  {
+    "id": "fx07",
+    "name": "Confirm",
+    "group": "Effects",
+    "duration": 1.25
+  },
+  {
+    "id": "fx08",
+    "name": "Bass drop",
+    "group": "Effects",
+    "duration": 1.49
+  },
+  {
+    "id": "fx09",
+    "name": "Glass tinkle",
+    "group": "Effects",
+    "duration": 0.625
+  },
+  {
+    "id": "fx10",
+    "name": "Double click",
+    "group": "Effects",
+    "duration": 0.312
+  },
+  {
+    "id": "fx11",
+    "name": "Engine rev",
+    "group": "Effects",
+    "duration": 1.499
+  },
+  {
+    "id": "fx12",
+    "name": "Arcade rush",
+    "group": "Effects",
+    "duration": 1.36
+  },
+  {
+    "id": "fx13",
+    "name": "Coin scatter",
+    "group": "Effects",
+    "duration": 1.331
+  },
+  {
+    "id": "fx14",
+    "name": "Clap",
+    "group": "Effects",
+    "duration": 0.227
+  },
+  {
+    "id": "fx15",
+    "name": "Level up",
+    "group": "Effects",
+    "duration": 1.004
+  },
+  {
+    "id": "fx16",
+    "name": "Metal hit",
+    "group": "Effects",
+    "duration": 0.53
+  },
+  {
+    "id": "fx17",
+    "name": "Soft thud",
+    "group": "Effects",
+    "duration": 0.609
+  },
+  {
+    "id": "fx18",
+    "name": "Slam",
+    "group": "Effects",
+    "duration": 0.867
+  },
+  {
+    "id": "fx19",
+    "name": "Deep sweep",
+    "group": "Effects",
+    "duration": 2.235
+  },
+  {
+    "id": "fx20",
+    "name": "Electric crackle",
+    "group": "Effects",
+    "duration": 0.898
+  },
+  {
+    "id": "bed01",
+    "name": "Night window",
+    "group": "Music",
+    "duration": 15.8
+  },
+  {
+    "id": "bed02",
+    "name": "Catwalk",
+    "group": "Music",
+    "duration": 15.8
+  },
+  {
+    "id": "bed03",
+    "name": "Cloud room",
+    "group": "Music",
+    "duration": 15.8
+  },
+  {
+    "id": "bed04",
+    "name": "After hours",
+    "group": "Music",
+    "duration": 15.8
+  },
+  {
+    "id": "bed05",
+    "name": "Sunlit strings",
+    "group": "Music",
+    "duration": 15.8
+  },
+  {
+    "id": "bed06",
+    "name": "Neon skyline",
+    "group": "Music",
+    "duration": 15.8
+  }
+]

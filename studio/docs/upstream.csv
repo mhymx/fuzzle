@@ -1,0 +1,774 @@
+Upstream,Revision,Area,Module,Local entry,Dependency,Test scope,Status
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/accordion.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/alert-dialog.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/alert.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/aspect-ratio.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/avatar.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/badge.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/breadcrumb.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/button-group.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/button.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/calendar.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/card.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/carousel.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/chart.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/checkbox.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/collapsible.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/combobox.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/command.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/context-menu.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/dialog.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/direction.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/drawer.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/dropdown-menu.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/empty.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/field.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/form.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/hover-card.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/input-group.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/input-otp.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/input.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/item.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/kbd.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/label.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/menubar.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/native-select.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/navigation-menu.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/pagination.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/popover.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/progress.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/radio-group.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/resizable.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/scroll-area.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/select.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/separator.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/sheet.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/sidebar.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/skeleton.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/slider.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/sonner.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/spinner.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/switch.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/table.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/tabs.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/textarea.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/toggle-group.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/toggle.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/web/src/components/ui/tooltip.tsx,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,hooks,apps/web/src/hooks/use-mobile.ts,No direct equivalent,upstream-specific,not tested,excluded
+editor,e668010778568641babef2cc40be4703ae6916d6,lib,apps/web/src/lib/utils.ts,No direct equivalent,upstream-specific,not tested,excluded
+editor,e668010778568641babef2cc40be4703ae6916d6,router.tsx,apps/web/src/router.tsx,No direct equivalent,upstream-specific,not tested,excluded
+editor,e668010778568641babef2cc40be4703ae6916d6,routes,apps/web/src/routes/__root.tsx,Windows shell,WebView2,install and launch,replaced
+editor,e668010778568641babef2cc40be4703ae6916d6,routes,apps/web/src/routes/editor.tsx,Windows shell,WebView2,install and launch,replaced
+editor,e668010778568641babef2cc40be4703ae6916d6,routes,apps/web/src/routes/index.tsx,Windows shell,WebView2,install and launch,replaced
+editor,e668010778568641babef2cc40be4703ae6916d6,routeTree.gen.ts,apps/web/src/routeTree.gen.ts,No direct equivalent,upstream-specific,not tested,excluded
+editor,e668010778568641babef2cc40be4703ae6916d6,styles.css,apps/web/src/styles.css,No direct equivalent,upstream-specific,not tested,excluded
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/desktop/src/components/badge.rs,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/desktop/src/components/button.rs,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/desktop/src/components/context_menu.rs,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/desktop/src/components/label.rs,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/desktop/src/components/mod.rs,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/desktop/src/components/resizable.rs,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,components,apps/desktop/src/components/separator.rs,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,main.rs,apps/desktop/src/main.rs,No direct equivalent,upstream-specific,not tested,excluded
+editor,e668010778568641babef2cc40be4703ae6916d6,media,apps/desktop/src/panels/browser.rs,Projects and Layers,native storage,import and reopen,adapted
+editor,e668010778568641babef2cc40be4703ae6916d6,editor,apps/desktop/src/panels/inspector.rs,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,mod,apps/desktop/src/panels/mod.rs,No direct equivalent,upstream-specific,not tested,excluded
+editor,e668010778568641babef2cc40be4703ae6916d6,preview,apps/desktop/src/panels/preview.rs,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,panels,apps/desktop/src/panels/timeline.rs,Editor,"native host, React",shortcut and UI checks,partial
+editor,e668010778568641babef2cc40be4703ae6916d6,shell.rs,apps/desktop/src/shell.rs,No direct equivalent,upstream-specific,not tested,excluded
+editor,e668010778568641babef2cc40be4703ae6916d6,theme.rs,apps/desktop/src/theme.rs,No direct equivalent,upstream-specific,not tested,excluded
+editor,e668010778568641babef2cc40be4703ae6916d6,index.ts,apps/api/src/index.ts,No direct equivalent,upstream-specific,not tested,excluded
+editor,e668010778568641babef2cc40be4703ae6916d6,setup,crates/media/setup/setup.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/components/shortcuts-dialog.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/definitions.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/index.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/keybinding.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/keybindings/__tests__/persistence.test.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/keybindings/migrations/index.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/keybindings/migrations/v2-to-v3.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/keybindings/migrations/v3-to-v4.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/keybindings/migrations/v4-to-v5.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/keybindings/migrations/v5-to-v6.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/keybindings/migrations/v6-to-v7.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/keybindings/persisted-state.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/keybindings/persistence.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/keybindings-store.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/registry.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/types.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/use-action-handler.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/use-editor-actions.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/use-keybindings.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,actions,apps/web/src/actions/use-keyboard-shortcuts-help.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,animation,apps/web/src/animation/__tests__/animated-params.test.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,animation,apps/web/src/animation/bezier.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,animation,apps/web/src/animation/channel-data.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,animation,apps/web/src/animation/curve-bridge.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,animation,apps/web/src/animation/effect-param-channel.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,animation,apps/web/src/animation/graph-channels.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,animation,apps/web/src/animation/graphic-param-channel.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,animation,apps/web/src/animation/index.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,animation,apps/web/src/animation/interpolation.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,animation,apps/web/src/animation/keyframe-query.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,animation,apps/web/src/animation/keyframes.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,animation,apps/web/src/animation/path.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,animation,apps/web/src/animation/property-groups.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,animation,apps/web/src/animation/resolve.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,animation,apps/web/src/animation/transform.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,animation,apps/web/src/animation/types.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,animation,apps/web/src/animation/values.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/api/auth/[...all]/route.ts,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/api/feedback/route.ts,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/api/health/route.ts,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/api/sounds/search/route.ts,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/base-page.tsx,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/blog/[slug]/page.tsx,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/blog/page.tsx,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/brand/page.tsx,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/changelog/[version]/page.tsx,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/changelog/page.tsx,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/contributors/page.tsx,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/editor/[project_id]/page.tsx,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/globals.css,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/layout.tsx,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/metadata.ts,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/page.tsx,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/privacy/page.tsx,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/projects/page.tsx,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/projects/store.ts,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/roadmap/page.tsx,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/robots.ts,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/rss.xml/route.ts,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/sitemap.ts,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/sponsors/page.tsx,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,app,apps/web/src/app/terms/page.tsx,Windows shell,WebView2,install and launch,replaced
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,auth,apps/web/src/auth/client.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,auth,apps/web/src/auth/rate-limit.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,auth,apps/web/src/auth/server.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,background,apps/web/src/background/blur.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,background,apps/web/src/background/color.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,blog,apps/web/src/blog/query.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,blog,apps/web/src/blog/types.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,canvas,apps/web/src/canvas/sizes.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,changelog,apps/web/src/changelog/components/changelog-notification.tsx,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,changelog,apps/web/src/changelog/components/copy-markdown-button.tsx,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,changelog,apps/web/src/changelog/components/release.tsx,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,changelog,apps/web/src/changelog/entries/0.1.0.md,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,changelog,apps/web/src/changelog/entries/0.2.0.md,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,changelog,apps/web/src/changelog/entries/0.3.0.md,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,changelog,apps/web/src/changelog/entries/0.4.0.md,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,changelog,apps/web/src/changelog/utils.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,clipboard,apps/web/src/clipboard/handlers/elements.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,clipboard,apps/web/src/clipboard/handlers/index.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,clipboard,apps/web/src/clipboard/handlers/keyframes.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,clipboard,apps/web/src/clipboard/index.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,clipboard,apps/web/src/clipboard/types.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/base-command.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/batch-command.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/index.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/media/add-media-asset.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/media/index.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/media/remove-media-asset.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/preview-tracker.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/project/index.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/project/update-project-settings.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/scene/create-scene.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/scene/delete-scene.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/scene/index.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/scene/move-bookmark.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/scene/remove-bookmark.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/scene/rename-scene.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/scene/toggle-bookmark.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/scene/update-bookmark.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/clipboard/index.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/clipboard/paste-keyframes.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/clipboard/paste.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/delete-elements.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/duplicate-elements.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/effects/add-effect.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/effects/index.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/effects/remove-effect.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/effects/reorder-effect.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/effects/toggle-effect.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/effects/update-effect-params.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/index.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/insert-element.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/keyframes/index.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/keyframes/remove-effect-param-keyframe.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/keyframes/remove-keyframe.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/keyframes/retime-keyframe.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/keyframes/update-scalar-keyframe-curve.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/keyframes/upsert-effect-param-keyframe.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/keyframes/upsert-keyframe.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/masks/delete-custom-mask-points.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/masks/index.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/masks/insert-custom-mask-point.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/masks/remove-mask.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/masks/toggle-mask-inverted.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/move-elements.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/split-elements.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/toggle-source-audio-separation.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/element/update-elements.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/index.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/track/add-track.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/track/index.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/track/remove-track.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/track/toggle-track-mute.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/track/toggle-track-visibility.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,commands,apps/web/src/commands/timeline/tracks-snapshot.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editable-timecode.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/editor-header.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/export-button.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/mobile-gate.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/onboarding.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/assets/assets-panel-store.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/assets/drag-overlay.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/assets/draggable-item.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/assets/index.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/assets/tabbar.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/assets/views/assets.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/assets/views/base-panel.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/assets/views/settings/background.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/assets/views/settings/index.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/properties/components/element-params-tab.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/properties/components/keyframe-toggle.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/properties/components/property-param-field.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/properties/empty-view.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/properties/hooks/use-element-playhead.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/properties/hooks/use-keyframed-param-property.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/properties/hooks/use-property-draft.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/properties/index.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/properties/registry.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/panels/properties/stores/properties-store.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/editor/scenes-view.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/footer.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/gitHub-contribute-section.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/header.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/icons/brand.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/icons/index.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/icons/types.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/icons/ui.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/landing/handlebars.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/landing/hero.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/providers/editor-provider.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/section.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/storage-provider.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/theme-toggle.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/accordion.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/alert-dialog.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/alert.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/aspect-ratio.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/avatar.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/badge.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/breadcrumb.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/button.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/calendar.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/card.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/checkbox.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/collapsible.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/color-picker.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/context-menu.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/dialog.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/dropdown-menu.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/font-picker.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/form.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/hover-card.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/input.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/label.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/menubar.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/navigation-menu.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/number-field.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/popover.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/progress.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/prose.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/radio-group.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/react-markdown-wrapper.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/resizable.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/scroll-area.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/select.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/separator.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/sheet.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/skeleton.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/slider.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/sonner.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/spinner.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/split-button.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/switch.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/table.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/tabs.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/textarea.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/toast.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/toggle-group.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/toggle.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/tooltip.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,components,apps/web/src/components/ui/use-overlay-open-change.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,core,apps/web/src/core/index.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,core,apps/web/src/core/managers/audio-manager.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,core,apps/web/src/core/managers/clipboard-manager.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,core,apps/web/src/core/managers/commands.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,core,apps/web/src/core/managers/diagnostics-manager.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,core,apps/web/src/core/managers/media-manager.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,core,apps/web/src/core/managers/playback-manager.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,core,apps/web/src/core/managers/project-manager.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,core,apps/web/src/core/managers/renderer-manager.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,core,apps/web/src/core/managers/save-manager.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,core,apps/web/src/core/managers/scenes-manager.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,core,apps/web/src/core/managers/selection-manager.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,core,apps/web/src/core/managers/timeline-manager.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,data,apps/web/src/data/colors/pattern-craft.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,data,apps/web/src/data/colors/solid.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,data,apps/web/src/data/colors/syntax-ui.tsx,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,db,apps/web/src/db/index.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,db,apps/web/src/db/schema.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,diagnostics,apps/web/src/diagnostics/render-perf.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,diagnostics,apps/web/src/diagnostics/types.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,editor,apps/web/src/editor/cancel-interaction.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,editor,apps/web/src/editor/editor-store.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,editor,apps/web/src/editor/panel-store.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,editor,apps/web/src/editor/use-editor.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,editor,apps/web/src/editor/use-menu-preview.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,effects,apps/web/src/effects/components/assets-view.tsx,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,effects,apps/web/src/effects/components/effects-tab.tsx,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,effects,apps/web/src/effects/definitions/blur.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,effects,apps/web/src/effects/definitions/index.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,effects,apps/web/src/effects/index.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,effects,apps/web/src/effects/registry.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,effects,apps/web/src/effects/types.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,env,apps/web/src/env/web.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,export,apps/web/src/export/defaults.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,export,apps/web/src/export/index.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,export,apps/web/src/export/mime-types.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,feedback,apps/web/src/feedback/components/feedback-popover.tsx,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,feedback,apps/web/src/feedback/index.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,feedback,apps/web/src/feedback/queries.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,feedback,apps/web/src/feedback/types.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,fonts,apps/web/src/fonts/google-fonts.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,fonts,apps/web/src/fonts/system-fonts.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,fonts,apps/web/src/fonts/types.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,fonts,apps/web/src/fonts/use-font-atlas.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,fps,apps/web/src/fps/__tests__/fps.test.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,fps,apps/web/src/fps/defaults.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,fps,apps/web/src/fps/presets.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,fps,apps/web/src/fps/utils.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,gradients,apps/web/src/gradients/canvas.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,gradients,apps/web/src/gradients/index.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,gradients,apps/web/src/gradients/parser.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,graphics,apps/web/src/graphics/components/graphic-tab.tsx,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,graphics,apps/web/src/graphics/definitions/ellipse.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,graphics,apps/web/src/graphics/definitions/index.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,graphics,apps/web/src/graphics/definitions/polygon.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,graphics,apps/web/src/graphics/definitions/rectangle.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,graphics,apps/web/src/graphics/definitions/shared.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,graphics,apps/web/src/graphics/definitions/star.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,graphics,apps/web/src/graphics/index.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,graphics,apps/web/src/graphics/registry.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,graphics,apps/web/src/graphics/stroke.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,graphics,apps/web/src/graphics/types.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,guides,apps/web/src/guides/definitions/custom.tsx,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,guides,apps/web/src/guides/definitions/grid.tsx,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,guides,apps/web/src/guides/definitions/platforms.tsx,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,guides,apps/web/src/guides/definitions/tiktok-layout.tsx,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,guides,apps/web/src/guides/grid.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,guides,apps/web/src/guides/index.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,guides,apps/web/src/guides/preview-overlay.tsx,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,guides,apps/web/src/guides/registry.tsx,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,guides,apps/web/src/guides/types.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,hooks,apps/web/src/hooks/use-committed-ref.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,hooks,apps/web/src/hooks/use-container-size.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,hooks,apps/web/src/hooks/use-focus-lock.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,hooks,apps/web/src/hooks/use-fullscreen.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,hooks,apps/web/src/hooks/use-infinite-scroll.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,hooks,apps/web/src/hooks/use-mobile.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,hooks,apps/web/src/hooks/use-raf-loop.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,hooks,apps/web/src/hooks/use-resize-observer.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,hooks,apps/web/src/hooks/use-shift-key.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/__tests__/snap.test.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/builtin/box-like.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/builtin/definitions/cinematic-bars.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/builtin/definitions/diamond.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/builtin/definitions/ellipse.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/builtin/definitions/heart.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/builtin/definitions/index.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/builtin/definitions/rectangle.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/builtin/definitions/split.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/builtin/definitions/star.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/builtin/definitions/text.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/components/masks-tab.tsx,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/dimensions.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/feather.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/freeform/definition.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/freeform/path.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/geometry.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/handle-positions.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/index.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/param-update.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/registry.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/snap.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/types.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/use-mask-handles.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,masks,apps/web/src/masks/utils.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,media,apps/web/src/media/audio-mastering.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,media,apps/web/src/media/audio.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,media,apps/web/src/media/media-utils.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,media,apps/web/src/media/mediabunny.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,media,apps/web/src/media/processing.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,media,apps/web/src/media/thumbnail.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,media,apps/web/src/media/types.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,media,apps/web/src/media/upload-toast.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,media,apps/web/src/media/use-file-upload.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,media,apps/web/src/media/use-paste-media.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,media,apps/web/src/media/waveform-summary.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,panels,apps/web/src/panels/layout.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,params,apps/web/src/params/__tests__/channel-layout.test.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,params,apps/web/src/params/index.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,params,apps/web/src/params/registry.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/components/context-menu.tsx,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/components/cursors.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/components/guide-popover.tsx,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/components/handle-primitives.tsx,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/components/index.tsx,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/components/mask-handles.tsx,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/components/overlay-layer.tsx,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/components/preview-interaction-overlay.tsx,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/components/preview-viewport.tsx,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/components/snap-guides.tsx,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/components/text-edit-overlay.tsx,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/components/toolbar.tsx,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/components/transform-handles.tsx,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/controllers/preview-interaction-controller.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/controllers/transform-handle-controller.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/element-bounds.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/hit-test.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/hooks/use-preview-interaction.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/hooks/use-transform-handles.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/overlays.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/preview-coords.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/preview-snap.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/preview-store.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,preview,apps/web/src/preview/zoom.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,project,apps/web/src/project/components/delete-project-dialog.tsx,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,project,apps/web/src/project/components/migration-dialog.tsx,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,project,apps/web/src/project/components/project-info-dialog.tsx,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,project,apps/web/src/project/components/rename-project-dialog.tsx,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,project,apps/web/src/project/types.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,rendering,apps/web/src/rendering/animation-values.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,rendering,apps/web/src/rendering/index.ts,"Canvas, FX, Preview, Export",FFmpeg,test_compose.py,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,retime,apps/web/src/retime/__tests__/resolve.test.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,retime,apps/web/src/retime/__tests__/split.test.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,retime,apps/web/src/retime/audio-stretch.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,retime,apps/web/src/retime/index.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,retime,apps/web/src/retime/presets.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,retime,apps/web/src/retime/rate.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,retime,apps/web/src/retime/resolve.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,retime,apps/web/src/retime/split.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,ripple,apps/web/src/ripple/apply.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,ripple,apps/web/src/ripple/diff.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,ripple,apps/web/src/ripple/index.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,ripple,apps/web/src/ripple/shift.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,selection,apps/web/src/selection/attributes.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,selection,apps/web/src/selection/context.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,selection,apps/web/src/selection/editor-selection.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,selection,apps/web/src/selection/hit-testing.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,selection,apps/web/src/selection/hooks/use-box-select.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,selection,apps/web/src/selection/hooks/use-selection-scope.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,selection,apps/web/src/selection/index.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,selection,apps/web/src/selection/scope.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,selection,apps/web/src/selection/selectable-item.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,selection,apps/web/src/selection/selectable-surface.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,selection,apps/web/src/selection/selection-box.tsx,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,selection,apps/web/src/selection/state.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,selection,apps/web/src/selection/types.ts,Editor,"native host, React",shortcut and UI checks,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/canvas-renderer.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/canvas-utils.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/compositor/frame-descriptor.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/compositor/types.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/compositor/wasm-compositor.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/effect-preview.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/gpu-renderer.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/mask-feather.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/nodes/base-node.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/nodes/blur-background-node.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/nodes/color-node.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/nodes/effect-layer-node.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/nodes/graphic-node.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/nodes/image-node.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/nodes/root-node.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/nodes/sticker-node.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/nodes/text-node.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/nodes/video-node.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/nodes/visual-node.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/resolve.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/scene-builder.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/renderer/scene-exporter.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/components/storage-persistence-dialog.tsx,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/indexeddb-adapter.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/fixtures/index.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/fixtures/v0.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/fixtures/v1.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/fixtures/v2.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/fixtures/v3.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/fixtures/v5.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/helpers.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v0-to-v1.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v1-to-v2.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v15-to-v16.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v16-to-v17.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v18-to-v19.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v19-to-v20.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v2-to-v3.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v20-to-v21.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v21-to-v22.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v22-to-v23.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v26-to-v27.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v27-to-v28.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v28-to-v29.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v29-to-v30.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v3-to-v4.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v30-to-v31.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v4-to-v5.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v5-to-v6.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/__tests__/v8-to-v9.test.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/AGENTS.md,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/base.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/index.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/runner.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/index.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/types.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/utils.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v0-to-v1.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v1-to-v2.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v10-to-v11.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v11-to-v12.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v12-to-v13.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v13-to-v14.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v14-to-v15.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v15-to-v16.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v16-to-v17.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v17-to-v18.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v18-to-v19.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v19-to-v20.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v2-to-v3.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v20-to-v21.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v21-to-v22.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v22-to-v23.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v23-to-v24.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v24-to-v25.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v25-to-v26.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v26-to-v27.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v27-to-v28.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v28-to-v29.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v29-to-v30.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v3-to-v4.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v30-to-v31.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v4-to-v5.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v5-to-v6.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v6-to-v7.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v7-to-v8.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v8-to-v9.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/transformers/v9-to-v10.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v0-to-v1.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v1-to-v2.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v10-to-v11.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v11-to-v12.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v12-to-v13.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v13-to-v14.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v14-to-v15.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v15-to-v16.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v16-to-v17.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v17-to-v18.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v18-to-v19.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v19-to-v20.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v2-to-v3.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v20-to-v21.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v21-to-v22.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v22-to-v23.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v23-to-v24.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v24-to-v25.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v25-to-v26.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v26-to-v27.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v27-to-v28.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v28-to-v29.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v29-to-v30.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v3-to-v4.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v30-to-v31.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v4-to-v5.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v5-to-v6.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v6-to-v7.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v7-to-v8.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v8-to-v9.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/migrations/v9-to-v10.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/opfs-adapter.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/quota.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/service.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/types.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/use-local-storage.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/storage/use-storage-persistence.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/transcription/service.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/transcription/worker.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/video-cache/service.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,services,apps/web/src/services/waveform-cache/service.ts,Projects and Layers,native storage,import and reopen,adapted
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,site,apps/web/src/site/brand.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,site,apps/web/src/site/external-tools.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,site,apps/web/src/site/social.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,site,apps/web/src/site/sponsors.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,sounds,apps/web/src/sounds/components/assets-view.tsx,Cues,local library,real playback and mix,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,sounds,apps/web/src/sounds/sounds-store.ts,Cues,local library,real playback and mix,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,sounds,apps/web/src/sounds/types.ts,Cues,local library,real playback and mix,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,sounds,apps/web/src/sounds/use-sound-search.ts,Cues,local library,real playback and mix,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,speed,apps/web/src/speed/components/speed-tab.tsx,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,stickers,apps/web/src/stickers/__tests__/sticker-id.test.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,stickers,apps/web/src/stickers/categories.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,stickers,apps/web/src/stickers/components/assets-view.tsx,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,stickers,apps/web/src/stickers/index.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,stickers,apps/web/src/stickers/intrinsic-size.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,stickers,apps/web/src/stickers/providers/countries-data.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,stickers,apps/web/src/stickers/providers/flags.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,stickers,apps/web/src/stickers/providers/index.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,stickers,apps/web/src/stickers/providers/logos.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,stickers,apps/web/src/stickers/providers/shapes.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,stickers,apps/web/src/stickers/registry.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,stickers,apps/web/src/stickers/resolver.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,stickers,apps/web/src/stickers/sticker-id.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,stickers,apps/web/src/stickers/stickers-store.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,stickers,apps/web/src/stickers/types.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,subtitles,apps/web/src/subtitles/ass.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,subtitles,apps/web/src/subtitles/build-subtitle-text-element.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,subtitles,apps/web/src/subtitles/components/assets-view.tsx,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,subtitles,apps/web/src/subtitles/insert.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,subtitles,apps/web/src/subtitles/parse.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,subtitles,apps/web/src/subtitles/srt.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,subtitles,apps/web/src/subtitles/types.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,text,apps/web/src/text/background.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,text,apps/web/src/text/components/assets-view.tsx,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,text,apps/web/src/text/layout.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,text,apps/web/src/text/measure-element.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,text,apps/web/src/text/primitives.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,text,apps/web/src/text/typography.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/__tests__/update-pipeline.test.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/animation-snap-points.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/animation-targets.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/audio-constants.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/audio-display.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/audio-separation/index.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/audio-state.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/bookmarks/components/bookmarks.tsx,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/bookmarks/hooks/use-bookmark-drag.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/bookmarks/index.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/bookmarks/preview-overlay-source.tsx,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/bookmarks/snap-source.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/bookmarks/utils.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/audio-volume-line.tsx,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/audio-waveform.tsx,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/drag-line.tsx,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/drop-target.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/expanded-layout.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/graph-editor/bezier-graph.tsx,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/graph-editor/custom-presets-store.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/graph-editor/easing-presets.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/graph-editor/popover.tsx,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/graph-editor/session.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/graph-editor/use-controller.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/index.tsx,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/interaction.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/layers.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/layout.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/selection-hit-testing.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/snap-indicator.tsx,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/theme.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/timeline-element.tsx,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/timeline-playhead.tsx,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/timeline-ruler.tsx,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/timeline-tick.tsx,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/timeline-toolbar.tsx,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/timeline-track.tsx,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/components/track-layout.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/controllers/drag-drop-controller.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/controllers/element-interaction-controller.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/controllers/keyframe-drag-controller.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/controllers/playhead-controller.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/controllers/resize-controller.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/controllers/seek-controller.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/controllers/zoom-controller.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/creation.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/defaults.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/drag-source.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/drag-utils.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/drag.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/element-snap-source.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/element-utils.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/group-move/build-group.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/group-move/index.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/group-move/resolve-move.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/group-move/snap.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/group-move/track-placement.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/group-move/types.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/group-resize/compute-resize.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/group-resize/index.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/group-resize/types.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/hooks/element/use-element-interaction.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/hooks/element/use-element-selection.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/hooks/element/use-keyframe-box-select.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/hooks/element/use-keyframe-drag.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/hooks/element/use-keyframe-selection.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/hooks/use-edge-auto-scroll.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/hooks/use-element-preview.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/hooks/use-initial-scroll-bottom.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/hooks/use-scroll-position.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/hooks/use-scroll-sync.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/hooks/use-snap-indicator-position.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/hooks/use-timeline-drag-drop.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/hooks/use-timeline-playhead.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/hooks/use-timeline-resize.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/hooks/use-timeline-seek.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/hooks/use-timeline-zoom.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/index.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/pixel-utils.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/placement/__tests__/resolve.test.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/placement/apply.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/placement/compatibility.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/placement/index.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/placement/insert-index.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/placement/main-track.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/placement/overlap.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/placement/resolve.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/placement/track-factory.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/placement/types.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/playhead-snap-source.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/ruler-utils.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/scale.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/scenes.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/snapping/build.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/snapping/index.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/snapping/resolve.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/snapping/threshold.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/snapping/types.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/timeline-store.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/track-capabilities.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/track-element-update.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/tracks.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/types.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/update-pipeline.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,timeline,apps/web/src/timeline/zoom-utils.ts,Sequence / Cuts and Layers,Classic algorithms and Fuzzle controls,"duration and transition check, UI test",partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,transcription,apps/web/src/transcription/audio.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,transcription,apps/web/src/transcription/caption-defaults.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,transcription,apps/web/src/transcription/caption.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,transcription,apps/web/src/transcription/diagnostics.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,transcription,apps/web/src/transcription/languages.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,transcription,apps/web/src/transcription/models.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,transcription,apps/web/src/transcription/supported-languages.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,transcription,apps/web/src/transcription/types.ts,Text and Canvas,"Classic import, Whisper and libass",SRT and rendered captions,partial
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,types,apps/web/src/types/eyedropper.d.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,types,apps/web/src/types/soundtouchjs.d.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,utils,apps/web/src/utils/__tests__/math.test.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,utils,apps/web/src/utils/browser.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,utils,apps/web/src/utils/color.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,utils,apps/web/src/utils/date.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,utils,apps/web/src/utils/geometry.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,utils,apps/web/src/utils/id.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,utils,apps/web/src/utils/math.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,utils,apps/web/src/utils/platform.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,utils,apps/web/src/utils/string.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,utils,apps/web/src/utils/ui.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,wasm,apps/web/src/wasm/index.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,wasm,apps/web/src/wasm/media-time.ts,No direct equivalent,upstream-specific,not tested,excluded
+opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea,main.rs,apps/desktop/src/main.rs,No direct equivalent,upstream-specific,not tested,excluded

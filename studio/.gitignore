@@ -1,0 +1,16 @@
+ui/node_modules/
+ui/.next/
+ui/out/
+ui/next-env.d.ts
+ui/*.tsbuildinfo
+*.log
+*.zip
+*.exe
+*.db*
+*.gguf*
+__pycache__/
+.ruff_cache/
+*.env
+*.mp4
+*.webm
+*.wav

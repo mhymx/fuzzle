@@ -1,0 +1,121 @@
+
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+*{box-sizing:border-box}body{--paper:#f4f0e7;--card:#fffdf7;--text:#273b32;--soft:#626b61;--green:#285545;--line:#34463525;margin:0;background:var(--paper);color:var(--text);font:15px "Segoe UI",sans-serif}
+.night{--paper:#171e1d;--card:#242e2a;--text:#f9f6e8;--soft:#bfc7bf;--green:#346b59;--line:#b1beae44}
+main{min-height:100vh;padding:19px 27px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+header{text-align:center}svg{height:60px;width:60px;display:block;margin:0 auto 6px;filter:drop-shadow(0 4px 3px #252f2514)}
+h1{font-size:24px;letter-spacing:-.7px;margin:0;font-weight:650}small,summary{display:block;font-size:13px;color:var(--soft);line-height:1.45}
+section{display:grid;padding:12px 14px;border:1px solid var(--line);background:var(--card);border-radius:14px;gap:6px}
+.line,footer{display:flex;align-items:center;gap:9px;justify-content:space-between}
+footer{margin-top:3px}button,input,select{font:inherit;color:inherit;border-radius:9px;border:1px solid var(--line);background:var(--card);padding:7px 12px;min-width:0;max-width:100%}
+select{padding:6px 8px;font-size:14px}button{cursor:pointer;font-weight:550;transition:background .16s,transform .16s;font-size:14px;min-height:36px}
+button:enabled:hover{transform:translateY(-1px);filter:brightness(.965)}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #dc8558;outline-offset:2px}
+button:disabled{opacity:.52;cursor:default}.primary{color:white;background:var(--green);padding-inline:20px}.link{background:none;border-color:transparent}
+label{font-size:14px}span{overflow-wrap:anywhere}summary{cursor:pointer}summary:before{content:'＋  '}details[open] summary:before{content:'−  '}
+progress{border:0;width:100%;height:5px;display:block;accent-color:var(--green);border-radius:8px;overflow:hidden}progress::-webkit-progress-bar{background:#96a69850}progress::-webkit-progress-value{background:#558164;transition:width .18s}
+input[type=number]{width:70px}input[type=checkbox]{accent-color:var(--green)}
+#progress{text-align:center;padding:10px 25px 0}.status{text-align:center;padding-top:10px}
+#options{width:100%;font-size:15px;background-color:var(--paper);font-weight:550}
+#usage{min-height:37px}#setup{gap:10px}.spacer{flex:1}
+@media(max-height:360px){main{padding-block:9px;gap:8px}svg{height:48px;width:48px}section{padding-block:9px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+body{font-family:"Segoe UI Variable Text","Segoe UI",sans-serif;--accent:#ca7950;--green:#204f41;background:var(--paper);letter-spacing:-.08px}
+body.night{--green:#3d6e58}
+main{padding:19px 24px;gap:15px}
+main[data-view="0"]{justify-content:flex-start;padding:0 23px 16px;gap:13px}
+.hero{position:relative;margin:0 -23px 0;isolation:isolate;height:129px;display:grid;justify-items:center;align-content:center;overflow:hidden;background:linear-gradient(180deg,#f7f3e9 0%,#faf7ef 100%);color:#183a30;border-bottom:1px solid #32514320}
+.hero .scene{position:absolute;inset:0;z-index:-1;width:100%;height:100%;filter:none;margin:0;pointer-events:none}
+.hero>svg:not(.scene){margin-bottom:5px;height:55px;width:55px;filter:drop-shadow(0 4px 4px #14372f25)}
+.hero h1{font-size:25px;line-height:1.1;letter-spacing:-1px;margin:0 0 3px;font-weight:700}
+.hero small{font-size:12px;color:#4e6058;letter-spacing:.1px}
+section{border-radius:15px;box-shadow:0 1px 1px #20362806}
+#setup{gap:8px;padding:13px 15px;box-shadow:0 3px 8px #3e453807}
+#setup strong{font-size:15px;font-weight:650}#setup .line small{font-size:12px;display:flex;align-items:center;gap:6px}
+#setup .line small:before{content:"";height:6px;width:6px;border-radius:100%;background:#609772;box-shadow:0 0 0 3px #60977218}
+#usage{min-height:36px;font-size:13px;line-height:1.4}
+#options{padding:8px 11px;cursor:pointer;background:var(--paper);border-color:var(--line);border-radius:9px;font-size:14px}
+footer{margin-top:auto}main:not([data-view="0"]) footer{margin-top:6px}
+button{border-radius:10px;min-height:37px;font-weight:600}
+.primary{background:var(--green);box-shadow:inset 0 1px 0 #fff2,0 2px 3px #18221914;border:1px solid #0001;transition:filter .18s ease,transform .18s ease}
+.primary:enabled:hover{filter:brightness(1.12)}.link{padding-inline:6px}
+#install:after{content:" →";margin-left:8px}
+#progress{padding-inline:10px}progress::-webkit-progress-value{background:linear-gradient(90deg,#204f41,#799d69)}
+#root>*{animation:arrive .18s ease-out}
+@keyframes arrive{from{opacity:.65;transform:translateY(2px)}to{opacity:1;transform:none}}
+@media(max-height:367px){.hero{height:105px}.hero>svg:not(.scene){width:42px;height:42px}main[data-view="0"]{gap:8px}#setup{padding-block:8px}}
+@media(prefers-reduced-motion:reduce){#root>*{animation:none}button{transition:none}}
+</style></head><body>
+<template id="mark">LOGO</template><main id="root"></main>
+<script>
+const $=id=>document.getElementById(id),send=m=>window.chrome.webview.postMessage(m),g=1073741824,esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+let h={},s={edition:'Recommended',selected:'Keep',model:'',engine:'Signals',mode:'Off',desktop:true,profile:'Hybrid Auto',theme:'Tatami',assistant:'',cap:1,reserve:20},step=0,auto=false,pause=false,upgrade=false,done=false,snap=false
+const choices=[
+ ['Keep','Current settings · Recommended',0,'Keep your projects, model choices and settings. No files are sent to a provider during setup.'],
+ ['Signals','Local editing · Included',0,'Transcribe, find highlights and render on this PC. No sign-in or extra model downloads.'],
+ ['Kilo','Kilo.ai · Nemotron 3.5 Super VL',0,'Free trial · Text and contact sheets with approval. Kilo CLI included. Provider screening can affect images.'],
+ ['Ultra','Kilo.ai · Nemotron 3 Ultra · Paid',0,'Text only. Requires Kilo credits and confirmation per edit. Availability checked on first launch.'],
+ ['Particle','Kilo.ai · Particle 1 · Free',0,'Optional free image and transcript analysis. Kilo sign-in and availability checked at launch.'],
+ ['Qwen','Qwen3 0.6B · Q8_0',1.75,'Local ranking via llama.cpp. Optional 610 MiB download when first opened.'],
+ ['LFM','LFM2.5 350M · Q4_K_M',1.37,'Small local ranker for Magnitude. Requires its CLI and 219 MiB of weights.'],
+ ['Granite','Granite MoE 1B · Q4_K_M',1.93,'Sparse local ranking. Optional 784 MiB download at first launch.'],
+ ['GPT','GPT-OSS 20B · Q4_K_M',11.98,'Advanced reasoning. Optional 10.8 GiB download on first launch.'],
+ ['A3B','Qwen3 30B A3B · Q4_K_M',18.46,'Larger sparse model. Optional 17.3 GiB download on first launch.']]
+function welcome(){
+ return '<div class="hero"><svg class="scene" viewBox="0 0 500 130" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="fiber" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1H4M1 0V4" stroke="#876e41" opacity=".045" stroke-width=".55"/></pattern></defs><circle cx="413" cy="46" r="21" fill="#e8a172"/><path fill="#e2e6d6" d="M0 47L32 64 57 57 123 97 177 108 221 130H0ZM500 19L478 36 452 45 415 69 384 62 339 98 295 130H500Z"/><path fill="#bdccbc" d="M0 74L58 54 127 105 190 130H0ZM500 44L459 67 426 78 386 74 319 130H500Z"/><path fill="#809d87" d="M0 62L48 85 76 87 113 115 145 130H0ZM500 76L465 72 436 85 397 99 361 130H500Z"/><path fill="#3b6454" d="M0 86L46 99 84 122 119 130H0ZM500 90L451 105 406 130H500Z"/><path fill="#1e463e" d="M0 103L72 130H0ZM500 110L446 130H500Z"/><path d="M75 41q5 -2 9 2q1 -5 8 -6 M94 30q4 -1 6 2q1 -4 6 -4" stroke="#54725d" stroke-width="1.2" fill="none"/><path fill="url(#fiber)" d="M0 0H500V130H0z"/></svg>'+$('mark').innerHTML+'<h1>Fuzzle</h1><small>Windows x64　·　2.1</small></div>'
+}
+function header(t,small){return '<header>'+$('mark').innerHTML+'<h1>'+t+'</h1><small>'+small+'</small></header>'}
+function btn(text,action,cl=''){return '<button class="'+cl+'" onclick="'+action+'">'+text+'</button>'}
+function selector(key,items){return '<select aria-label="'+key+'" onchange="s.'+key+'=this.value;show(1)">'+items.map(i=>'<option '+(s[key]===i?'selected':'')+'>'+i+'</option>').join('')+'</select>'}
+function fit(o){return (!o[2]||h.available/g>=o[2])&&(o[0]!=='LFM'||h.magnitude)&&(o[0]!=='Kilo'||h.kilo)}
+function describe(){
+ let o=choices.find(x=>x[0]===s.selected)
+ $('usage').textContent=(fit(o)?o[3]:o[0]==='Kilo'?'Kilo CLI not detected. Add it later in Models.':o[0]==='LFM'&&!h.magnitude?'Install Magnitude first, or choose local editing.':'Needs about '+o[2]+' GiB free memory. '+(h.available/g).toFixed(1)+' GiB available.') 
+ $('install').disabled=!h.cpu||!fit(o)||!s.home
+}
+function volume(path){return (h.vols||[]).find(x=>path?.toLowerCase().startsWith(x.drive.toLowerCase()))}
+function driveInfo(path,bytes){
+ const d=volume(path);if(!d)return 'Choose a local drive'
+ const p=h.physical?.find(x=>x.drive===d.drive[0])
+ return esc(path)+' · '+esc(d.label)+' · Disk '+(p?.disk??'?')+' '+esc(p?.type||'unknown')+' · '+(d.free/g).toFixed(1)+' GiB free · '+Math.max(0,d.free/g-bytes).toFixed(1)+' after'
+}
+function show(page,err=''){
+ step=page;$('root').dataset.view=String(page);send('size:'+(page===0?'choose':page===1?'expand':'splash'))
+ let html='',title=upgrade?'Upgrade Fuzzle':'Install Fuzzle'
+ if(!page){
+ html=welcome()+'<section id="setup"><div class="line"><strong>Editing assistant</strong><small>'+(h.cpu?(h.ram/g).toFixed(0)+' GiB · '+esc((h.gpu?.split(',')[0]||'CPU').replace('NVIDIA GeForce ','')):'Checking this PC…')+'</small></div><select id="options" aria-label="Editing model" onchange="s.selected=this.value;describe()">'+choices.filter(o=>upgrade||o[0]!=='Keep').map(o=>'<option value="'+o[0]+'" '+(s.selected===o[0]?'selected':'')+'>'+o[1]+(fit(o)||!h.cpu?'':' · Low fit')+'</option>').join('')+'</select><small id="usage"></small></section><footer>'+btn('Customize','show(1)','link')+'<div class="spacer"></div>'+btn('Cancel',"send('close')")+'<button id="install" class="primary" onclick="install()">'+title+'</button></footer>'
+ }else if(page===1){
+ html='<div class="line"><h1>Customize Fuzzle</h1>'+btn('Rescan',"send('rescan')")+'</div><small>'+esc(h.cpu)+' · '+esc((h.gpu?.split(',')[0]||'CPU').replace('NVIDIA GeForce ',''))+' · '+(h.available/g).toFixed(1)+' GiB RAM free</small><section><div class="line"><b>Primary library</b>'+btn('Choose folder',"send('primary')")+'</div><small>'+driveInfo(s.home,2.2)+'</small><div class="line"><b>SSD assistance</b><div>'+selector('mode',['Off','Auto','Custom'])+' '+btn('Browse',"send('assistant')")+'</div></div>'
+ if(s.mode!=='Off')html+='<small>'+driveInfo(s.assistant,s.cap)+'</small><div class="line"><label>Cap GiB <input type="number" min=".01" step=".1" value="'+s.cap+'" onchange="s.cap=+this.value"></label><label>Reserve GiB <input type="number" value="'+s.reserve+'" onchange="s.reserve=+this.value"></label></div><small>Temporary analysis files only. Same disk may give no speed benefit.</small>'
+ html+='</section><section><div class="line"><label><input type="checkbox" '+(s.desktop?'checked':'')+' onchange="s.desktop=this.checked"> Desktop shortcut</label>'+selector('profile',['Hybrid Auto','Balanced','Eco','Quality','Offline'])+selector('theme',['Tatami','Shoji','Sumi','Matcha','Washi','Kintsugi','Midnight'])+'</div><details><summary>Components and licenses</summary><small>Kilo CLI 7.8.40 (MIT), FFmpeg, yt-dlp, Whisper Small, MiniLM, llama.cpp and llama-swap. Only selected weights download on first launch. Kilo terms apply to cloud use. Based on SupoClip, Noncommercial Source License 1.1. OpenCut Classic · MIT. Full notices in Settings.</small></details></section><small>'+(upgrade?'Existing preferences stay in place. Change storage in Settings after upgrade.':'Setup is local. The assistant drive is optional.')+'</small><footer>'+btn('Back','show(0)')+btn('Done','show(0)','primary')+'</footer>'
+ }else if(page===2){
+ html=header('Fuzzle','2.1')+'<div id="progress"><progress id="bar" max="100" value="0"></progress><small class="status" id="status">Preparing the installation…</small><details><summary>Details</summary><small id="log"></small></details></div><footer>'+btn('Cancel',"send('cancel')")+'<button id="pause" onclick="pause=!pause;send(\'pause\');this.textContent=pause?\'Resume\':\'Pause\'">Pause</button></footer>'
+ }else if(page===3){
+ html=header('Setup paused',esc(err))+'<footer>'+btn('Back','show(0)')+btn('Retry','install()','primary')+'</footer>'
+ }else{
+ html=header('Fuzzle is ready','2.1 · Your library stays on this PC')+'<footer>'+btn('Open library',"send('library')",'link')+btn('Launch Fuzzle',"send('launch')",'primary')+'</footer>'
+ }
+ $('root').innerHTML=html;if(!page)describe()
+}
+function install(){
+ if(s.profile==='Offline'&&!['Keep','Signals'].includes(s.selected)){show(3,'Choose local editing for a fully offline installation.');return}
+ const o=choices.find(v=>v[0]===s.selected)
+ if(!fit(o))return
+ if(s.mode!=='Off'&&(!volume(s.assistant)||s.cap<=0||s.cap+s.reserve>volume(s.assistant).free/g)){show(3,'Choose an assistant folder with enough space or turn assistance off.');return}
+ pause=false;show(2);send('install:'+JSON.stringify({...s,model:o[2]?o[1]:''}))
+}
+window.chrome.webview.addEventListener('message',e=>{
+ const x=e.data
+ if(x.op==='init'){upgrade=x.upgrade;auto=x.automatic;s.selected=upgrade?'Keep':'Signals';if(!upgrade)choices[1][1]='Local editing · Recommended';s.home=x.home;s.name=x.name;s.legacy=x.legacy;document.body.classList.toggle('night',x.night);show(0)}
+ if(x.op==='hardware'){h=x;try{h.physical=[JSON.parse(h.disks)].flat()}catch{}if(step<2)show(step);if(auto){auto=false;setTimeout(()=>{send('snap:setup-0');setTimeout(()=>{show(1);setTimeout(()=>{send('snap:setup-1');setTimeout(install,550)},700)},550)},600)}}
+ if(x.op==='primary'){s.home=x.paths[0];show(1)}
+ if(x.op==='assistant'){s.assistant=x.paths[0];const v=volume(s.assistant);if(v){s.reserve=Math.ceil(Math.max(20,v.total/g*.1));s.cap=Math.max(.1,Math.floor(Math.min(8,v.free/g*.05,v.free/g-s.reserve)*10)/10)}show(1)}
+ if(x.op==='progress'&&$('bar')){const n=Math.floor(x.bytes*100/x.total);$('bar').value=n;$('status').textContent='Installing and verifying components · '+n+'%';$('log').textContent=x.component+' · '+(x.speed/1048576).toFixed(1)+' MiB/s';if(n>16&&!snap){snap=true;send('snap:setup-4')}}
+ if(x.op==='checking'){$('status').textContent='Checking media tools and local speech…';$('pause').disabled=true}
+ if(x.op==='failed'){show(3,x.reason);send('snap:recovery')}
+ if(x.op==='done'){show(5);setTimeout(()=>send('snap:setup-5'),600)}
+})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(step===1||step===3)show(0);else send(step===2?'cancel':'close')}if(e.key==='Enter'&&step===0&&document.activeElement===document.body)$('install').click()})
+</script></body></html>
+

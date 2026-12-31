@@ -1,0 +1,26 @@
+{
+  "name": "fuzzleclips-ui",
+  "version": "2.1.0",
+  "description": "",
+  "scripts": {
+    "build": "next build --webpack",
+    "check": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "SEE-LICENSE-IN-LICENSE",
+  "dependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.2",
+    "lucide-react": "1.98.0",
+    "motion": "15.0.4",
+    "next": "16.5.3",
+    "prettier": "3.10.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "5.9.3"
+  },
+  "private": "true"
+}
