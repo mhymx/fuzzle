@@ -9,6 +9,7 @@ body {
   background: #f2eee4;
   color: #273c31;
 }
+body:has(.studio[data-theme="Graphite"]),
 body:has(.studio[data-theme="Midnight"]),
 body:has(.studio[data-theme="Kintsugi"]) {
   background: #141414;
@@ -96,6 +97,21 @@ body:has(.studio[data-theme="Kintsugi"]) {
       transparent 67.2%
     ),
     linear-gradient(64deg, transparent 55%, #bd9f5925 55.05%, transparent 55.2%);
+  color-scheme: dark;
+}
+/* OpenCut desktop theme.rs dark semantic colors, e6680107, MIT */
+[data-theme="Graphite"] {
+  --paper: oklch(0.145 0 0);
+  --surface: oklch(0.205 0 0);
+  --ink: oklch(0.985 0 0);
+  --muted: oklch(0.708 0 0);
+  --brand: oklch(0.922 0 0);
+  --on: oklch(0.205 0 0);
+  --wash: oklch(0.269 0 0);
+  --sun: oklch(0.87 0 0);
+  --trees: oklch(0.439 0 0);
+  --edge: oklch(1 0 0 / 0.1);
+  --matrix: none;
   color-scheme: dark;
 }
 [data-theme="Midnight"] {
@@ -623,6 +639,7 @@ section.hero {
 .stats .tone3 {
   color: #8f5680;
 }
+[data-theme="Graphite"] .stats i,
 [data-theme="Midnight"] .stats i,
 [data-theme="Kintsugi"] .stats i {
   color: var(--tone);
@@ -2281,3 +2298,34 @@ main:has(.editing.pro) .toolbarMagic select {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Local Auto Edit settings and batch review */
+.generation {margin:0}
+.generation summary {padding:10px 14px;border:1px solid var(--edge);border-radius:11px;color:var(--ink)}
+.genTools,.genLooks,.genChoices,.genTabs,.genCuts {display:grid;gap:8px;align-content:start}
+.genTools {grid-template-columns:120px 1fr;background:var(--paper);border-radius:14px;padding:14px}
+.genLooks {grid-template-columns:1fr minmax(98px,138px)}
+.genChoices {grid-template-columns:repeat(auto-fit,minmax(123px,1fr))}
+.genTools button {justify-content:flex-start;text-align:left;flex-wrap:wrap}
+.genTools button[aria-pressed=true] {outline:1px solid var(--brand);background:var(--wash)}
+.genChoices small {display:block;width:100%;font-size:11px}
+.genChoices i {width:9px;height:9px;border-radius:10px}
+.captionDemo,.reelStill {position:relative;overflow:hidden;border-radius:13px;background:radial-gradient(ellipse at 52% 37%,#ad8973,#29282e 75%);aspect-ratio:9/16;color:white;text-shadow:0 2px 4px #000;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:18% 5% 23%;font-size:15px}
+.captionDemo strong {animation:cueIn .36s ease-out}
+@keyframes cueIn {from{opacity:0;transform:translateY(6px) scale(.82)}}
+.momentGrid {display:grid;gap:15px;grid-template-columns:repeat(auto-fill,minmax(min(100%,274px),1fr));margin:15px 0}
+.momentGrid .moment {padding:13px;gap:9px;min-width:0;margin:0}
+.momentGrid h3 {font-size:16px;overflow-wrap:anywhere}
+.momentGrid .between {flex-wrap:wrap;gap:10px;margin-top:auto}
+.momentGrid details {margin:0}
+.momentGrid .score {flex-shrink:0}
+.momentGrid .reelStill,.reel {width:100%;height:clamp(230px,35vh,388px);border-radius:11px;overflow:hidden;background:#111;color:white;object-fit:contain;position:relative}
+.momentGrid .reelStill {padding:0;border:0;align-items:center;justify-content:center}
+.reelStill img {position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:.8}
+.reelStill span {position:absolute;top:8%;font:bold 17px/1.12 Impact,Arial;text-transform:uppercase;white-space:normal;max-width:86%;overflow-wrap:anywhere}
+.reelStill b {position:absolute;bottom:9px;right:10px;font-size:12px}
+.reelStill svg {position:relative;width:40px;height:40px;background:#0008;border-radius:50%;padding:9px}
+@media(max-width:850px){.genTools {grid-template-columns:1fr}.genTabs{display:flex;flex-wrap:wrap}}
+
+.momentGrid {scroll-margin-top:128px}
+.momentGrid .moment>.between {align-items:flex-start}

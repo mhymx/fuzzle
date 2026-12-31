@@ -1,4 +1,5 @@
 "use client";
+import { Generation, Duration, Progress, defaults } from "./generation";
 import React, { useState, useEffect, useRef } from "react";
 import {
   House,
@@ -92,11 +93,11 @@ function Jobs({ jobs, open, full }: any) {
               <span className="truncate">{j.title}</span>
             </div>
             <small>
-              {j.message}
+              {j.message}{j.momentCount ? " · "+j.momentCount+(j.momentCount===1?" moment":" moments") : ""}
               {j.seconds ? " · " + j.seconds + " s" : ""}
               {j.reused ? " · cached" : ""}
             </small>
-            {j.state === "working" && <progress value={j.percent} max={100} />}
+            {j.state === "working" && <Progress job={j} />}
           </div>
           <div className="line">
             {j.state === "done" ? (
@@ -149,6 +150,9 @@ function Discover({ p, queue, initial, s, remoteState }: any) {
     [prompt, P] = useState(""),
     [fresh, F] = useState(true),
     [stream, streamSet] = useState(false),
+    [autoRoll, setAutoRoll] = useState(false),
+    [settings, changeSettings] = useState<Obj>(defaults),
+    [renderAll, setRenderAll] = useState(false),
     [layout, layoutSet] = useState(
       initial === "Find highlights" ? "Director" : "Standard",
     ),
@@ -161,6 +165,13 @@ function Discover({ p, queue, initial, s, remoteState }: any) {
   const kilo = s.engine === "Kilo.ai";
   const offer = remoteState?.offers?.find((x: any) => x.id === s.model);
   const includeFrames = frames && (!kilo || offer?.vision);
+  useEffect(() => {
+    try { changeSettings({...defaults,...JSON.parse(localStorage.getItem("clip-settings") || "{}")}); } catch {}
+  }, []);
+  function setSettings(x: Obj) {
+    changeSettings(x);
+    localStorage.setItem("clip-settings",JSON.stringify({...x,phrases:""}));
+  }
   function auto() {
     if (remote && kilo && !offer) {
       toast("Refresh access in Models before using Kilo.");
@@ -196,6 +207,10 @@ function Discover({ p, queue, initial, s, remoteState }: any) {
       );
     if (remote && !approved) return;
     queue("Auto Edit", {
+      ...settings,
+      durationMode: editing==="Find highlights" ? settings.durationMode : "Custom",
+      renderAll: editing==="Find highlights" && renderAll,
+      autoRoll,
       streamPreset: stream && layout === "Reaction" && finish === "Spotlight",
       finish: layout === "Standard" ? "Classic" : finish,
       tighten:
@@ -257,6 +272,8 @@ function Discover({ p, queue, initial, s, remoteState }: any) {
               return;
             }
             streamSet(true);
+            changeSettings(defaults);
+            setRenderAll(false);
             layoutSet("Reaction");
             L(60);
             C(1);
@@ -293,6 +310,22 @@ function Discover({ p, queue, initial, s, remoteState }: any) {
         </small>
       </div>
       <div className="line wrap">
+        <small>Auto B-roll</small>
+        <Toggle label="Auto B-roll" on={autoRoll} set={setAutoRoll} />
+        {autoRoll && (
+          <button onClick={() => api("open", { folder: "B-roll" })}>
+            <FolderOpen size={15} /> Footage folder
+          </button>
+        )}
+      </div>
+      <Generation options={settings} set={setSettings} highlights={editing==="Find highlights"} reset={()=>{setSettings(defaults);setAutoRoll(false);setRenderAll(false);C(3);L(30);}}/>
+      {autoRoll && (
+        <small>
+          Match spoken words to filenames like “city train.mp4” or reuse related
+          shots from the source. Edit cutaways in Layers. Keep files in place.
+        </small>
+      )}
+      <div className="line wrap">
         <small>
           {remote
             ? "Review before sending · " +
@@ -324,7 +357,7 @@ function Discover({ p, queue, initial, s, remoteState }: any) {
               value={finish}
               set={setFinish}
             />
-            {finish === "Spotlight" && editing !== "Polish whole clip" && (
+            {finish === "Spotlight" && editing !== "Polish whole clip" && !settings.pauseCut && !settings.fillerCut && ["Auto","Custom"].includes(settings.durationMode) && (
               <>
                 <span className="grow" />
                 <small>Tighten pauses</small>
@@ -385,12 +418,13 @@ function Discover({ p, queue, initial, s, remoteState }: any) {
               <input
                 type="number"
                 min={1}
-                max={10}
+                max={30}
                 value={count}
                 onChange={(e) => C(+e.target.value)}
               />
             </label>
-            <label>
+            <Duration o={settings} set={setSettings} />
+            {settings.durationMode==="Custom" && <label>
               Seconds{" "}
               <input
                 type="number"
@@ -399,10 +433,18 @@ function Discover({ p, queue, initial, s, remoteState }: any) {
                 value={length}
                 onChange={(e) => L(+e.target.value)}
               />
-            </label>
+            </label>}
             <span className="grow" />
             <small>Fresh only</small>
             <Toggle label="Fresh only" on={fresh} set={F} />
+          </div>
+          <div className="line wrap">
+            <button title="Choose a clip count and spread short highlights across the recording. Click Auto Edit to start." onClick={()=>{C(Math.max(1,Math.min(30,Math.floor(p.duration/24))));setSettings({...settings,durationMode:"Short",spread:true});}}>Quick batch</button>
+            <small>Spread across video</small>
+            <Toggle label="Spread across video" on={!!settings.spread} set={spread=>setSettings({...settings,spread})}/>
+            <small>Export batch</small>
+            <Toggle label="Export batch" on={renderAll} set={setRenderAll}/>
+            <small>Up to 30 distinct moments. Lengths are before cleanup.</small>
           </div>
         </>
       )}
@@ -437,6 +479,7 @@ function Discover({ p, queue, initial, s, remoteState }: any) {
 export default function Studio() {
   const [data, D] = useState<Obj>(),
     [page, G] = useState("Home"),
+    [order, setOrder] = useState("Best first"),
     [project, I] = useState(""),
     [id, H] = useState(""),
     [note, N] = useState(""),
@@ -478,10 +521,14 @@ export default function Studio() {
           toast("Ready for Auto Edit · " + j.title);
         } else {
           toast(j.kind + " complete · " + j.seconds + " s");
-          if (j.kind === "Auto Edit" && j.project === projectRef.current) {
+          if (j.kind === "Auto Edit" && j.project === (projectRef.current || x.projects[0]?.id)) {
             J(false);
+            if (j.momentCount > 1) {
+              setOrder("Latest batch");
+              if (localStorage.getItem("page")==="Moments") requestAnimationFrame(()=>document.querySelector(".momentGrid")?.scrollIntoView({behavior:"smooth",block:"start"}));
+            }
             if (
-              j.studio &&
+              j.studio && j.momentCount !== undefined && j.momentCount <= 1 &&
               ["Moments", "Editor"].includes(localStorage.getItem("page") || "")
             )
               openClip({ id: j.project }, { id: j.clip });
@@ -1169,8 +1216,14 @@ export default function Studio() {
                         </div>
                       </section>
                     </details>
-                    <div className="between top">
-                      <h2>{p.clips.length} moments</h2>
+                    <div className="between top wrap">
+                      <h2>{order==="Latest batch"?p.clips.filter((c:Obj)=>c.batch===p.batch).length:p.clips.length} moments</h2>
+                      <Select label="Sort moments" value={order} items={["Best first","Timeline","Latest batch"]} set={setOrder}/>
+                      {p.clips.length>0 && <button onClick={async()=>{
+                        const all=p.clips.filter((c:Obj)=>c.batch===p.batch);
+                        if(!window.confirm("Queue "+all.length+" exports from the latest batch?"))return;
+                        for(const c of all) await queue("Export",{project:p.id,clip:await api("clip",{project:p.id,id:c.id})});
+                      }}>Export latest batch</button>}
                       {search}
                       <button
                         onClick={() => {
@@ -1182,7 +1235,8 @@ export default function Studio() {
                         Find more
                       </button>
                     </div>
-                    {p.clips
+                    <div className="momentGrid">
+                    {p.clips.filter((c:Obj)=>order!=="Latest batch" || c.batch===p.batch).sort((a:Obj,b:Obj)=>order==="Timeline"?a.start-b.start:(b.score||0)-(a.score||0))
                       .filter((c: any) =>
                         (c.hook + " " + c.quote)
                           .toLowerCase()
@@ -1194,28 +1248,39 @@ export default function Studio() {
                         );
                         return (
                           <section className="moment" key={c.id}>
+                            {(() => {
+                              const e=data.exports.find((x:Obj)=>x.clip===c.id);
+                              return (e || preview) ? <video className="reel" controls preload="metadata" src={media(e?"export":"preview",(e||preview).id)+"#t=0.15"}/> :
+                                <button className="reelStill" title="Render preview" onClick={async()=>queue("Preview",{project:p.id,clip:await api("clip",{project:p.id,id:c.id})})}>
+                                  <img loading="lazy" alt="" onError={e=>{if(e.currentTarget.src.includes("/poster/"))e.currentTarget.src=media("cover",p.id)}} src={media(c.poster?"poster":"cover",c.poster || p.id)}/><span>{c.hook}</span><Play/><b>{time(c.end-c.start)}</b>
+                                </button>;
+                            })()}
                             <div className="line">
-                              <img
-                                alt=""
-                                className="smallcover"
-                                src={media("cover", p.id)}
-                              />
+
                               <div className="grow">
                                 <h3>{c.hook}</h3>
                                 <small>
                                   Batch {c.batch} · {time(c.start)} –{" "}
-                                  {time(c.end)} · {c.preset}
+                                  {time(c.end)} · {c.timeline?.captionsOn===false?"Off":c.timeline?.captionLook || c.preset}
                                 </small>
                               </div>
-                              {c.score && (
+                              {c.score != null && (
                                 <span
                                   className="score"
-                                  title="Editorial estimate"
+                                  title="Editorial estimate out of 100. This is not a prediction of views."
                                 >
                                   {c.score}/100
                                 </span>
                               )}
                             </div>
+                            {c.virality && (
+                              <small title="Each category scores up to 25 points">
+                                Hook {c.virality.hook} · Engagement {c.virality.engagement} · Value {c.virality.value} · Shareability {c.virality.shareability}
+                              </small>
+                            )}
+                            {c.autoRoll && (
+                              <small>{c.timeline?.overlays?.filter((o: Obj) => o.autoRoll).length || 0} B-roll shots · {c.autoRoll}</small>
+                            )}
                             {c.ranking && (
                               <small>
                                 {c.ranking.provider} · {c.ranking.model}{" "}
@@ -1225,10 +1290,10 @@ export default function Studio() {
                                 {c.ranking.fallback || c.ranking.reason}
                               </small>
                             )}
-                            {c.quote && <p>{c.quote.slice(0, 330)}</p>}
+                            {c.quote && <details><summary>Transcript</summary><p>{c.quote}</p></details>}
                             <div className="between wrap">
                               <small>{c.reason}</small>
-                              <div className="line">
+                              <div className="line wrap">
                                 {preview && (
                                   <button onClick={() => watch(preview, true)}>
                                     <Play />
@@ -1258,6 +1323,7 @@ export default function Studio() {
                           </section>
                         );
                       })}
+                    </div>
                   </>
                 ) : (
                   empty

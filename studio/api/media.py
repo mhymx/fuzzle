@@ -262,7 +262,10 @@ def analyze(p, opt, s, show, check):
                 x["end"]=min(b,round(a+x["end"],4))
         data["energy"]=[0]*int(a*4)+data["energy"]+[0]*max(0,int((p["duration"]-b)*4))
         data["region"]=region
-    data["candidates"] = pool(data, p["duration"], 30)
+    import autocut
+    autocut.settings(opt,p["duration"])
+    data["poolLength"] = max(8,min(150,int(opt.get("length",30))))
+    data["candidates"] = pool(data, p["duration"], data["poolLength"])
     db.write(d / "analysis.json", data)
     show(
         "Ranking complete moments" if not p["reused"] else "Reusing saved analysis", 75
@@ -272,7 +275,9 @@ def analyze(p, opt, s, show, check):
     if not region and p.get("audio") and 1<covered<p["duration"]-3:
         p["notice"]=(p.get("notice","")+" Audio ends at %d:%02d. Later frames have no recorded dialogue."%(covered//60,covered%60)).strip()
     import timeline
-    for clip in clips:
+    for n,clip in enumerate(clips):
+        check()
+        show(f"Editing moment {n+1} of {len(clips)}", 76+int(n*18/len(clips)))
         if region:clip["analysisFolder"]=d.name
         timeline.create(p,clip,data,opt)
         if clip.get("timeline") and (opt.get("finish")=="Spotlight" or clip.get("ranking",{}).get("vision")):
@@ -280,6 +285,17 @@ def analyze(p, opt, s, show, check):
             director.polish(p,clip,data,opt,check)
             if opt.get("streamPreset") and opt.get("finish")=="Spotlight" and clip["timeline"]["layout"]=="Reaction":
                 director.finish_sequence(clip,{})
+        autocut.apply(p,clip,data,opt,check)
+        if opt.get("spread") or len(clips)>1:
+            poster = db.folder(p) / ("moment-"+clip["id"]+".jpg")
+            try:
+                run([FF,"-nostdin","-loglevel","error","-ss",clip["start"]+.32,"-threads","1","-i",p["path"],
+                     "-frames:v","1","-vf","scale=480:-2","-q:v","4","-y",poster],check,timeout=15)
+                if poster.is_file():
+                    clip["poster"]=clip["id"]
+                    db.save("poster",clip["id"],dict(path=str(poster)))
+            except (ValueError,OSError,RuntimeError):
+                check()
     check()
     with db.LOCK:
         latest = db.project(p["id"])

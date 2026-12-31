@@ -4,7 +4,7 @@ using System.Diagnostics;
 using System.Windows.Forms;
 using System.Reflection;
 [assembly:AssemblyTitle("Fuzzle Setup")]
-[assembly:AssemblyVersion("2.1.0.6")]
+[assembly:AssemblyVersion("2.1.0.7")]
 [assembly:AssemblyProduct("FuzzleClips")]
 static class Boot {
  [STAThread] static int Main(string[] args) {

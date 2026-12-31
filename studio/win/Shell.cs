@@ -20,7 +20,7 @@ using Microsoft.Web.WebView2.Core;
 using Microsoft.Web.WebView2.WinForms;
 [assembly:AssemblyProduct("FuzzleClips")]
 [assembly:AssemblyTitle("Fuzzle")]
-[assembly:AssemblyVersion("2.1.0.6")]
+[assembly:AssemblyVersion("2.1.0.7")]
 [assembly:AssemblyInformationalVersion("2.1.0")]
 sealed class StudioIntro:Panel {
  readonly Image mark;

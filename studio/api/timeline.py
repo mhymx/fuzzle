@@ -240,7 +240,13 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         g.sort(key=lambda v:v[0])
         for i,(a,b,word,src) in enumerate(g):
             if i+1<len(g):b=min(b+.24,g[i+1][0])
-            if reaction:
+            if t.get("captionLook"):
+                def color(key):
+                    v=str(t.get(key,""))
+                    return v if re.fullmatch("[A-Fa-f0-9]{6}",v) else "FFFFFF"
+                text=" ".join(("{\\c&H"+color("captionActive" if j==i else "captionBase")+"&}"+v[2].upper()) for j,v in enumerate(g))
+                if t["captionLook"]=="Neon":text=r"{\blur1.4\shad3\4c&HFF41FF&}"+text
+            elif reaction:
                 text=" ".join(("{\\c&H"+accent+"&}" if j==i else "{\\c&HFFFFFF&}")+v[2].upper() for j,v in enumerate(g))
             else:
                 color={"Right":"FFFFFF","Guest":"FFE099","Third":"FFE099"}.get(src.get("speaker"),"69FF58")
@@ -310,6 +316,11 @@ def compile_graph(p,c,words,w,h,file):
     g.append("[vid]"+pre+"split[face][desk]")
     if t.get("canvasMode")=="Fill" or c.get("aspect","9:16") in ("16:9","1:1","4:5"):
         g.extend(["[face]nullsink",f"[desk]{fill(w,h,zoom)}[base]"])
+    elif t.get("fullFrame"):
+        g.extend(["[face]nullsink", "[desk]split[back][front]",
+            f"[back]scale={w//4}:{h//4},boxblur=14:2,eq=brightness=-0.20,scale={w}:{h}[blur]",
+            f"[front]scale={w}:{h}:force_original_aspect_ratio=decrease:force_divisible_by=2,setsar=1[full]",
+            "[blur][full]overlay=(W-w)/2:(H-h)/2[base]"])
     elif t["layout"]=="Interview":
         top=round(h*bound(t["panel"],36,57)/200)*2
         g.extend([f"[face]{cam},{fill(w,top,zoom)}[sp]",f"[desk]{bg},{fill(w,h-top)}[ctx]","[sp][ctx]vstack[base]"])
@@ -329,6 +340,28 @@ def compile_graph(p,c,words,w,h,file):
     layers=t.get("overlays",[])[:6].copy()
     if c.get("broll"):layers.append(dict(path=c["broll"],at=c["start"]+float(c.get("placement",0)),width=100,x=0,y=0,duration=4))
     src="base"
+    # Keep editable positioning, opacity and audio when a cutaway is customized.
+    from supo.broll_overlay import normalize_broll_overlays,broll_overlay_graph
+    stock=[];stock_ids=set()
+    for layer in layers:
+        if not layer.get("autoRoll") or layer.get("mute") or not layer.get("fill") or layer.get("audio","Mute")!="Mute" or layer.get("opacity",100)!=100 or layer.get("crop") or layer.get("rotation") or layer.get("keyColor") in ("Green","Blue","Black"):
+            continue
+        pos=outtime(spans,layer["at"])
+        if pos is None:continue
+        file_path=Path(layer["path"])
+        if not file_path.is_file():raise ValueError("B-roll file moved. Replace or remove it in Layers.")
+        stock_ids.add(id(layer))
+        stock.append(dict(start=pos,path=file_path,duration=bound(layer["duration"],.08,total),offset=bound(layer.get("offset",0),0,100000)))
+    shots=normalize_broll_overlays(stock,total,min_duration=.08)
+    if shots and len(shots)==len(stock):
+        for shot in shots:
+            offset=shot["offset"]
+            if offset>=probe(shot["path"])["duration"]:raise ValueError("B-roll offset exceeds footage duration.")
+            args+=["-threads","1","-ss",offset,"-t",shot["duration"]+.5,"-i",shot["path"]]
+            shot["offset"]=0
+        fragment,label=broll_overlay_graph("[base]",shots,w,h,idx)
+        g.append(fragment);idx+=len(shots);src=label[1:-1]
+        layers=[x for x in layers if id(x) not in stock_ids]
     for layer in layers:
         when=outtime(spans,layer["at"])
         if when is None or layer.get("mute"):continue

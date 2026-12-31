@@ -9,6 +9,7 @@ export const themes = [
   "Washi",
   "Kintsugi",
   "Midnight",
+  "Graphite",
 ];
 export const materials = ["Matte", "Frosted Glass", "Liquid Glass"];
 export const profiles = [

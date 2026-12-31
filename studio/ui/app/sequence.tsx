@@ -104,7 +104,10 @@ export function Sequence({
     rate = /^(24|25|30|50|60) fps$/.test(t.outputRate || "")
       ? parseInt(t.outputRate)
       : Number(p.rate.split("/")[0]) / Number(p.rate.split("/")[1]) || 30;
-  const update = (diff: Obj) => edit({ timeline: { ...t, ...diff } });
+  const update = (diff: Obj) => edit({ timeline: { ...t,
+    ...(diff.accent ? {captionActive:undefined,captionBase:undefined,captionLook:undefined} : {}),
+    ...(diff.layout || diff.composition || diff.canvasMode || diff.cameraOn ? {fullFrame:false} : {}),
+    ...diff } });
   const reorder = (target: number) => {
     const list = [...rows];
     const v = list.splice(i, 1)[0];
@@ -793,6 +796,24 @@ export function Sequence({
             </span>{" "}
             THE CUT
           </div>
+          <Row name="Caption style">
+            <Select label="Caption style" value={t.captionLook || "As edited"}
+              items={["As edited","Default","Hormozi","MrBeast","Minimal","TikTok","Neon","Podcast"]}
+              set={(look:string)=>{
+                const spec:Obj = {
+                  Default:["Impact",100,"Pop","FFFFFF","47DDFF"],
+                  Hormozi:["Arial Black",103,"Pop","FFFFFF","63FF47"],
+                  MrBeast:["Impact",122,"Bounce","36F6FF","4848FF"],
+                  Minimal:["Segoe UI",79,"Fade","FFFFFF","FFFFFF"],
+                  TikTok:["Arial Black",98,"Pop","FFFFFF","A734FF"],
+                  Neon:["Bahnschrift",107,"Spring","FFFF58","FF41FF"],
+                  Podcast:["Verdana",89,"Fade","FFFFFF","FFE099"],
+                };
+                if(!spec[look])return update({captionLook:undefined});
+                const [captionFont,captionSize,motion,captionBase,captionActive]=spec[look];
+                update({captionLook:look,captionsOn:true,captionFont,captionSize,motion,captionBase,captionActive});
+              }}/>
+          </Row>
           {seg("Font", "captionFont", [
             "Impact",
             "Arial Black",

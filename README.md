@@ -18,13 +18,14 @@
 
 ## Make a clip
 
-Drop in a video or paste a link. In **Moments**, choose a length and click **Auto Edit**. Pick your favorite highlight, tweak it and **Export**.
+Drop in a video or paste a link. Choose **Moments → Find highlights → Quick batch → Auto Edit**. Edit your favorites or turn on **Export batch** before you start.
 
 ## What’s inside
 
-- **Auto clipping** · Find highlights, follow speakers or try *Stream reaction* for a one-minute cut with face cam framing.
+- **Auto clipping** · Pick up to 30 distinct moments, sort by score or time, and follow speakers. Try *Stream reaction* for a one-minute cut.
+- **Auto B-roll** · Add keyword-named videos to the footage folder or reuse related shots. Adjust the cuts in Layers.
 - **Timeline** · Drag, split and trim layers. Change speed, reverse a shot or freeze a frame.
-- **Captions** · Edit words and timing, animate headlines or import subtitles.
+- **Captions** · Preview seven looks, animate headlines, trim pauses and remove filler phrases.
 - **Looks** · Try *Improve* for timed zooms and effects. Mix 12 templates, 28 shapes and 23 transitions.
 - **Sound** · Add your own music or voiceover, pick from 20 effects and six loops, and lower music under speech.
 - **Export** · Save watermark-free MP4s in vertical, square or widescreen, up to 4K and 60 fps on supported hardware.
@@ -34,7 +35,7 @@ Drop in a video or paste a link. In **Moments**, choose a length and click **Aut
 
 ![Fuzzle editor and timeline](studio/docs/editor.png)
 
-Crop, stabilize, adjust color, key out a green screen or add a video overlay. Choose from [seven workspace themes](studio/docs/themes.png), keep files on a second drive and reopen previous edits.
+Crop, stabilize, adjust color, key out a green screen or add a video overlay. Choose from eight workspace themes, keep files on a second drive and reopen previous edits.
 
 Local transcription and rendering work without a subscription. Optional AI providers can review transcripts and selected frames with your approval.
 
@@ -44,7 +45,7 @@ Local transcription and rendering work without a subscription. Optional AI provi
 
 **64-bit Windows** with Edge WebView2 and .NET Framework 4.8. Allow **3 GB** for Fuzzle plus space for videos. Tested on Windows 11 with **16 GB RAM**. A dedicated graphics card is optional.
 
-[Quick guide](studio/GUIDE.md) · [Setup and recovery](studio/README.md) · [AI options](studio/BENCHMARKS.md) · [License](LICENSE)
+[Quick guide](studio/GUIDE.md) · [Setup and recovery](studio/README.md) · [AI options](studio/BENCHMARKS.md) · [Credits and limits](studio/UPSTREAM.md) · [License](LICENSE)
 
 ---
 

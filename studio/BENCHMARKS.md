@@ -1,4 +1,19 @@
-# Fuzzle 2.1 RC 5 test notes
+# Fuzzle 2.1 test notes
+
+## Quick batch
+
+| Input | Result | Time |
+| --- | --- | ---: |
+| 730 seconds of silent test motion at 320×180, 2 fps | 30 editable, non-overlapping selections with thumbnails | 50.55 s |
+| One selection from the motion test | Rendered preview | 2.05 s |
+| 95-second narrated animation, 1280×720 | 3 distinct selections with cached speech and scene analysis, via the app | 5.97 s |
+| Same narrated source in the batch export test | 3 vertical MP4s with B-roll, captions, original audio and cleanup | 41.41 s of rendering |
+
+The selection times exclude import and export. All three spoken exports decoded through the end with both audio and video. The silent test measures batch handling on synthetic motion. It cannot measure speech understanding or performance on a full-resolution stream. Other work was running on the PC during these measurements.
+
+See [test commands](UPSTREAM.md#verify-with-the-windows-runtime). Provider timings below come from the earlier 2.1 release candidate. The batch tests used local signals.
+
+## Earlier provider tests
 
 The test PC ran Windows 11 with 16 GB of RAM and a GTX 1650 Ti with 4 GB of VRAM. These are individual measurements on one PC. Results vary with source material, background load and model state.
 

@@ -94,6 +94,7 @@ export function Appearance({ s, save }: any) {
               "Soft stationery grain",
               "Charcoal with brushed gold",
               "Low light, high contrast",
+              "Neutral blacks and whites from OpenCut",
             ][themes.indexOf(theme)]
           }
         >

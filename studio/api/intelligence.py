@@ -274,86 +274,7 @@ def similar(a, b):
     return len(x & y) / max(1, len(x | y))
 
 
-def pool(analysis, duration, length):
-    seg = analysis["segments"]
-    powers = analysis["energy"]
-    points = analysis["points"]
-    if not seg:
-        windows = [
-            (i, min(i + length, duration), "")
-            for i in range(0, math.ceil(duration), max(3, int(length / 2)))
-            if duration - i >= min(5, length)
-        ]
-    else:
-        sentences = []
-        phrase = []
-        for word in [w for s in seg for w in s["words"]]:
-            if phrase and word["start"] - phrase[-1]["end"] > 1.2:
-                sentences.append(phrase)
-                phrase = []
-            phrase.append(word)
-            if re.search(r'[.!?…]["”]?$', word["word"]) or len(phrase) >= 50:
-                sentences.append(phrase)
-                phrase = []
-        if phrase:
-            sentences.append(phrase)
-        windows = []
-        for i, s in enumerate(sentences):
-            start = max(0, s[0]["start"] - 0.18)
-            text = []
-            for j in range(i, min(i + 18, len(sentences))):
-                end = min(duration, sentences[j][-1]["end"] + 0.24)
-                text += [w["word"] for w in sentences[j]]
-                if end - start >= length * 0.62 or j == len(sentences) - 1:
-                    if end - start >= min(6, length * 0.45):
-                        windows.append((start, end, " ".join(text)))
-                    if end - start >= length:
-                        break
-    out = []
-    for a, b, text in windows:
-        changes = [pt["delta"] for pt in points if a <= pt["at"] < b]
-        power = powers[int(a * 4) : int(b * 4)]
-        peak = max(power, default=0) / max(0.001, max(powers, default=0))
-        action = min(1, max(changes, default=0) / 40)
-        faces = [pt["faces"][0] for pt in points if a <= pt["at"] < b and pt["faces"]]
-        intro = bool(
-            re.search(
-                r"\b(why|how|what|try|wait|instead|secret|trick|bakit|paano|never|first|finally)\b",
-                text[:85],
-                re.I,
-            )
-        )
-        score = 45 + int(
-            13 * peak
-            + 8 * action
-            + 10 * intro
-            + 8 * (text.endswith((".", "!", "?")))
-            + 9 * (1 - min(1, abs(b - a - length) / length))
-        )
-        reason = (
-            "A clear opening and sentence ending"
-            if intro
-            else "Strong change in the picture"
-            if action > 0.5
-            else "A rise in audio energy"
-            if peak > 0.6
-            else "A complete speech segment"
-            if text
-            else "Continuous visual sequence"
-        )
-        out.append(
-            dict(
-                start=round(a, 3),
-                end=round(b, 3),
-                score=score,
-                reason=reason,
-                action=action,
-                quote=text,
-                hook=" ".join(text.split()[:7]).rstrip(",.") or "Untitled moment",
-                focus=round(statistics.median(faces) * 100) if faces else 50,
-            )
-        )
-    return out
+from moments import pool, shortlist, spread_batch
 
 
 styles = {
@@ -371,7 +292,7 @@ def discover(p, analysis, opt, s,check=lambda:None):
     style = opt.get("style", "Best")
     spec = re.search(r"(\d+)[ -]?(seconds?|sec|s)\b", prompt, re.I)
     length = max(8, min(150, int(spec[1]) if spec else int(opt.get("length", 30))))
-    count = max(1, min(10, int(opt.get("count", 3))))
+    count = max(1, min(30, int(opt.get("count", 3))))
     if "five" in prompt.lower():
         count = 5
     duration = p["duration"]
@@ -400,11 +321,19 @@ def discover(p, analysis, opt, s,check=lambda:None):
     else:
         candidates = (
             pool(analysis,duration,int(length*1.33)) if opt.get("tighten") and opt.get("finish")=="Spotlight"
-            else analysis["candidates"] if length == 30 else pool(analysis, duration, length)
+            else analysis["candidates"] if length == analysis.get("poolLength",30) else pool(analysis, duration, length)
         )
         if opt.get("tighten") and opt.get("finish")=="Spotlight" and opt.get("layout")=="Reaction":
             from director import arcs,momentum
-            candidates=candidates+arcs(analysis,p,length)
+            candidates=candidates+pool(analysis,duration,int(length*1.33),arcs(analysis,p,length))
+        if opt.get("limits"):
+            minimum,maximum = opt["limits"]
+            within = [c for c in candidates if minimum<=c["end"]-c["start"]<=maximum]
+            if within:
+                candidates = within
+            elif duration>maximum:
+                candidates = [c for c in candidates if c["end"]-c["start"]<=maximum] or candidates
+                p["notice"]="No exact duration match. Using the nearest sentence boundaries."
         lo, hi = (3600, 7200) if "second hour" in prompt.lower() else (0, duration)
         if "funni" in prompt.lower():
             style = "Funny"
@@ -428,7 +357,7 @@ def discover(p, analysis, opt, s,check=lambda:None):
                         timeout=300,
                     )
                 )
-                similarities = dict(zip((c["start"] for c in candidates), values))
+                similarities = dict(zip(((c["start"],c["end"]) for c in candidates), values))
             except Exception:
                 p["notice"] = "Semantic matching unavailable. Used transcript search."
             finally:
@@ -459,7 +388,7 @@ def discover(p, analysis, opt, s,check=lambda:None):
                         if re.search(r"\b(?:wait|hold on|hang on|sandali)[.!?,]?$",closing):pacing-=6
             return (pacing+
                 c["score"]
-                + similarities.get(c["start"], 0) * 50
+                + similarities.get((c["start"],c["end"]), 0) * 50
                 + len(tokens(c["quote"]) & tokens(query)) * 14
                 + (20 * c["action"] if style == "High-energy" else 0)
             )
@@ -471,6 +400,7 @@ def discover(p, analysis, opt, s,check=lambda:None):
         )
         if opt.get("fresh", True) or style == "Fresh":
             candidates = [c for c in candidates if fresh(c, p["clips"])]
+        candidates = shortlist(candidates)
     if not candidates:
         raise ValueError(
             "No unused moments fit. Shorten the target or turn Fresh only off to make a variation."
@@ -524,7 +454,11 @@ def discover(p, analysis, opt, s,check=lambda:None):
             finally:
                 unload(provider, model)
     selected = []
+    if opt.get("spread"):
+        candidates = spread_batch(candidates,count,duration)
     for c in candidates:
+        if opt.get("spread") and any(c["start"]<k["end"] and k["start"]<c["end"] for k in selected):
+            continue
         if fresh(c, selected):
             selected.append(
                 dict(

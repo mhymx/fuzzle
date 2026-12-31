@@ -343,10 +343,22 @@ def process(j):
                 else:
                     clips = media.analyze(p, opt, s, show, check)
                 j.update(clip=clips[0]["id"], reused=p["reused"], ranking=clips[0].get("ranking"),studio=bool(clips[0].get("timeline")))
-                show("Preparing preview", 77)
-                if opt.get("preview", True):
+                j["momentCount"]=len(clips)
+                if opt.get("renderAll"):
+                    # Stable child IDs prevent duplicate renders after a restart.
+                    batch = [c for c in p["clips"] if c["batch"]==clips[0]["batch"]]
+                    with db.LOCK:
+                        for c in batch:
+                            child=j["id"]+"-"+c["id"]
+                            if not db.get("job",child,{}):
+                                db.save("job",child,dict(id=child,kind="Export",project=p["id"],
+                                    options=dict(project=p["id"],clip=c),state="queued",message="Waiting",
+                                    title=c["hook"],percent=0))
+                    wake.set()
+                elif opt.get("preview", True) and not opt.get("spread"):
+                    show("Preparing preview", 94)
                     j["preview"] = media.render(
-                        p, clips[0], s, lambda t, v: show(t, 78 + v // 5), check, True
+                        p, clips[0], s, lambda t, v: show(t, 94 + v // 20), check, True
                     )
             elif kind in ("Export", "Preview"):
                 j["clip"] = opt["clip"]["id"]
@@ -431,7 +443,7 @@ def worker():
                 )
                 if job:
                     busy = job["id"]
-                    job.update(state="working")
+                    job.update(state="working",startedAt=time.time())
                     db.save("job", busy, job)
             if not job:
                 wake.wait(15)
@@ -551,7 +563,7 @@ def state():
 @app.get("/file/{kind}/{i}")
 def file(kind: str, i: str):
     if kind=="sound" and re.fullmatch(r"(?:fx|bed)\d{2}",i):f=db.APP/"Sounds"/(i+".mp3")
-    elif kind in ("preview", "export", "voice", "sheet"):
+    elif kind in ("preview", "export", "voice", "sheet", "poster"):
         f = Path(db.get(kind, i, {})["path"])
     elif kind in ["cover", "proxy", "source"]:
         p = db.project(i)
@@ -860,6 +872,7 @@ def action(op: str, o: dict):
             if o.get("export"):
                 path = Path(db.get("export", o["export"])["path"]).parent
             if o.get("folder") in [
+                "B-roll",
                 "Library",
                 "Exports",
                 "Reports",
@@ -868,6 +881,7 @@ def action(op: str, o: dict):
                 "Cache",
             ]:
                 path = db.ROOT / o["folder"]
+                if o["folder"] == "B-roll":path.mkdir(exist_ok=True)
             if not path.is_dir():
                 raise ValueError("Folder unavailable")
             os.startfile(path)
